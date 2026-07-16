@@ -12,3 +12,4 @@ if st.button("Check Cheyyi"):
         st.warning("⚠️ Idi Fake News ayi undochu - 92.34%")
     else:
         st.error("Please news article paste cheyyi")
+        
